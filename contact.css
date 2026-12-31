@@ -136,22 +136,4 @@ footer {
   padding: 18px 6%;
   margin-top: 50px;
 }
-@keyframes haraka {
-  0% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-  100%{
-     transform: translateY(0px);
-  }
-}
 
-.animation {
-    /*animation-name: haraka;
-  animation.duration: 2s;
-  animation-iteration-count: infinites;
-  */
-  animation: haraka 2s ease-in-out infinite;
-}
