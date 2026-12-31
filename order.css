@@ -129,6 +129,10 @@ nav a.active {
   background-color: #d97706;
 }
 .animation {
+    /*animation-name: haraka;
+  animation.duration: 2s;
+  animation-iteration-count: infinites;
+  */
   animation: haraka 2s ease-in-out infinite;
 }
 
