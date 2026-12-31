@@ -99,6 +99,7 @@ nav a.active {
   height: 140px;
   
   
+
   
   object-fit: cover;
   border-radius: 10px;
@@ -165,6 +166,7 @@ nav a.active {
   
   object-fit: contain;
   margin-bottom: 10px;
+  
 }
 
 footer {
@@ -175,19 +177,4 @@ footer {
   margin-top: 50px;
 }
 
-@keyframes haraka {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
 
-.animation {
-    /*animation-name: haraka;
-  animation.duration: 2s;
-  animation-iteration-count: infinites;
-  */
-  animation: haraka 2s ease-in-out infinite;
-}
