@@ -1,90 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SPORT ZONE | Order</title>
-    <link rel="stylesheet" href="order.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPORT ZONE | Complete Your Order</title>
+  <link rel="stylesheet" href="order.css">
 </head>
 <body>
-    <header>
-        <a href="index.html" class="logo">⚽ SPORT <span>ZONE</span></a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="products.html" class="active">Products</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <main class="order-page">
+    <a href="products.html" class="back-link">← Back to Products</a>
+    <h1 class="order-title">COMPLETE YOUR ORDER</h1>
 
-    <section class="container">
-        <h1 class="section-title">COMPLETE YOUR ORDER</h1>
-        <div class="two-col">
-            <div class="card-box">
-                <form action="confirmation.html" method="get">
-                    <div class="form-group">
-                        <label for="product">Select Product</label>
-                        <select id="product" name="product" required>
-                            <option value="T-Shirt Nike (150 DH)">T-Shirt Nike — 150 DH</option>
-                            <option value="Tracksuit Adidas (300 DH)">Tracksuit Adidas — 300 DH</option>
-                            <option value="T-Shirt Barça (180 DH)">T-Shirt Barça — 180 DH</option>
-                            <option value="Ball Champions (120 DH)">Ball Champions — 120 DH</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="size">Size</label>
-                        <select id="size" name="size" required>
-                            <option value="S">S</option>
-                            <option value="M" selected>M</option>
-                            <option value="L">L</option>
-                            <option value="XL">XL</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="qty">Quantity</label>
-                        <input type="number" id="qty" name="qty" min="1" max="20" value="1" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="fullname">Full Name</label>
-                        <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" id="phone" name="phone" placeholder="06 XX XX XX XX" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="address">Delivery Address & City</label>
-                        <input type="text" id="address" name="address" placeholder="Street, quartier, city" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="payment">Payment Method</label>
-                        <select id="payment" name="payment" required>
-                            <option value="Cash on Delivery">Cash on Delivery</option>
-                            <option value="Bank Transfer">Bank Transfer</option>
-                        </select>
-                    </div>
-
-                    <button type="submit" class="btn animation">CONFIRM ORDER</button>
-                </form>
-            </div>
-
-            <div class="card-box">
-                <h3>Order Info</h3>
-                <p>Cash on delivery available across Morocco.</p>
-            </div>
+    <div class="order-layout">
+      <form action="confirmation.html" method="get" class="order-form">
+        <div class="field">
+          <label for="product">Select Product</label>
+          <select id="product" name="product">
+            <option value="neymar-jersey">Neymar Barça Jersey — 300 DH</option>
+            <option value="yamal-jersey">Lamine Yamal Jersey — 300 DH</option>
+            <option value="messi-jersey">Messi Argentina Jersey — 600 DH</option>
+            <option value="kacm-jersey">KACM Jersey — 300 DH</option>
+            <option value="ronaldo-jersey">Ronaldo 7 Jersey — 500 DH</option>
+            <option value="xavi-jersey">Xavi Barça Jersey — 400 DH</option>
+            <option value="ronaldinho-jersey">Ronaldinho Barça Jersey — 400 DH</option>
+            <option value="terstegen-jersey">Ter Stegen Barça Jersey — 180 DH</option>
+            <option value="adidas-cleats">adidas Cleats — 350 DH</option>
+            <option value="predator-cleats">Predator Cleats — 350 DH</option>
+            <option value="f50-messi-cleats">adidas F50 Cleats — 2000 DH</option>
+            <option value="ucl-ball">Ball Champions League — 200 DH</option>
+            <option value="laliga-ball">Ball La Liga — 120 DH</option>
+            <option value="epl-ball">Ball Premiere League — 120 DH</option>
+          </select>
         </div>
-    </section>
 
-    <footer>
-        © 2026 SPORT ZONE. All rights reserved.
-    </footer>
+        <div class="row-2">
+          <div class="field">
+            <label for="size">Size</label>
+            <select id="size" name="size">
+              <option value="S">S</option>
+              <option value="M" selected>M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="quantity">Quantity</label>
+            <input id="quantity" name="quantity" type="number" min="1" value="1">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="fullname">Full Name</label>
+            <input id="fullname" name="fullname" type="text" placeholder="Your full name" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="06 XX XX XX XX" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="address">Delivery Address &amp; City</label>
+          <input id="address" name="address" type="text" placeholder="Street, quartier, city" required>
+        </div>
+
+        <p class="payment-note">Payment: Cash on Delivery across Morocco</p>
+        <button type="submit" class="btn-confirm">CONFIRM ORDER</button>
+      </form>
+
+      <aside class="order-summary">
+        <h2>Order Info</h2>
+        <p class="summary-main">Cash on delivery available across Morocco.</p>
+        <ul class="trust-list">
+          <li>Fast confirmation before shipping</li>
+          <li>Check your item before paying</li>
+          <li>Easy exchange if size doesn't fit</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
 </body>
 </html>
