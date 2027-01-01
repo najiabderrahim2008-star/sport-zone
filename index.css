@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 * {
@@ -5,11 +6,14 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
-  margin: 0;
-  padding: 0;
-  background-color: #f4f7fb;
-  color: #1e293b;
+   
+ font-family: 'Poppins', sans-serif;
+background-image: url("barca3d.jpg");
+margin: 0;
+padding: 0;
+background-color: #f4f7fb;
+color:1e293b ;
+
 }
 
 a {
@@ -68,7 +72,8 @@ nav a.active {
 }
 
 .hero {
-  background-color: #134074;
+  
+  
   color: white;
   padding: 70px 6%;
   display: flex;
@@ -77,10 +82,12 @@ nav a.active {
   gap: 30px;
   flex-wrap: wrap;
 }
+/*background-color: #134074;*/
 
 .hero h1 {
   font-size: 2.3rem;
-  
+  color: white;
+  text-shadow: 3px 3px 8px black;
   margin: 0 0 10px 0;
 }
 
@@ -132,8 +139,10 @@ nav a.active {
 
 .section-title {
   text-align: center;
-  color: #0b2545;
+  color: #222;
   margin-bottom: 25px;
+  font-weight: bold;
+  font-size: 28px;
 }
 
 .categories-grid {
@@ -143,8 +152,19 @@ nav a.active {
    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
 }
-
-
+.categories-grid a{
+  transition: 0.4s;
+}
+.categories-grid a:hover{
+  transform: translateY(-12px);
+  box-shadow: 0 10px 25px rgb(0,0,0,0.3);
+}
+.categories-grid img{
+  transition: 0.4s;
+}
+.categories-grid img:hover{
+  transform: scale(1.08);
+}
 
 .category-card {
   background-color: white;
@@ -176,5 +196,4 @@ footer {
   padding: 18px 6%;
   margin-top: 50px;
 }
-
 
